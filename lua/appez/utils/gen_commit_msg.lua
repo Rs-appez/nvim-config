@@ -170,3 +170,10 @@ local models = {
 -- 		end
 -- 	end,
 -- })
+
+
+local M = {}
+
+M.get_staged_diff = get_staged_diff
+
+return M
