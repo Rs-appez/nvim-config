@@ -11,7 +11,12 @@ return {
             enabled = true,
             timeout = 3000,
         },
-        picker = { enabled = true },
+        picker = { enabled = true ,
+            layout = {
+                preset = "vertical",
+                fullscreen = true,
+            },
+        },
         quickfile = { enabled = false },
         scope = { enabled = true },
         statuscolumn = { enabled = true },
